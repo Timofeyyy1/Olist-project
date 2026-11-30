@@ -34,4 +34,4 @@ SELECT
 FROM items 
 GROUP BY category
 ORDER BY revenue DESC
-LIMIT 10
+LIMIT 10;

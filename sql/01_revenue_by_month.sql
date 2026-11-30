@@ -21,4 +21,4 @@ JOIN payments_per_order as p
     on p.order_id = o.order_id
 WHERE o.order_status = 'delivered'
 GROUP BY d_month
-ORDER BY d_month 
+ORDER BY d_month;
